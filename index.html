@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hello from my first Cloud Agent</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: light;
+        --bg-start: #f4f1ea;
+        --bg-end: #e8eef6;
+        --ink: #1c1a16;
+        --muted: #5c584f;
+        --accent: #2f6fed;
+        --card: rgba(255, 255, 255, 0.78);
+        --border: rgba(28, 26, 22, 0.08);
+        --shadow: 0 24px 60px rgba(44, 55, 80, 0.08);
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+        font-family: "Instrument Sans", "Segoe UI", sans-serif;
+        color: var(--ink);
+        background:
+          radial-gradient(circle at top left, rgba(47, 111, 237, 0.12), transparent 32%),
+          radial-gradient(circle at 85% 20%, rgba(245, 166, 35, 0.16), transparent 28%),
+          linear-gradient(160deg, var(--bg-start), var(--bg-end));
+      }
+
+      main {
+        width: min(640px, 100%);
+        padding: 48px 40px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 28px;
+        box-shadow: var(--shadow);
+        backdrop-filter: blur(16px);
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 16px;
+        padding: 6px 12px;
+        border-radius: 999px;
+        background: rgba(47, 111, 237, 0.08);
+        color: var(--accent);
+        font-size: 0.8rem;
+        font-weight: 500;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+      }
+
+      .dot {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: var(--accent);
+      }
+
+      h1 {
+        font-size: clamp(2rem, 5vw, 3.1rem);
+        font-weight: 600;
+        line-height: 1.15;
+        letter-spacing: -0.04em;
+      }
+
+      p {
+        max-width: 34ch;
+        margin-top: 16px;
+        color: var(--muted);
+        font-size: 1.05rem;
+        line-height: 1.6;
+      }
+
+      @media (max-width: 600px) {
+        main {
+          padding: 32px 24px;
+          border-radius: 22px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="eyebrow"><span class="dot"></span> Cloud Agent</div>
+      <h1>Hello from my first Cloud Agent</h1>
+      <p>A simple first page, built to be clean, modern, and easy to open anywhere.</p>
+    </main>
+  </body>
+</html>
